@@ -1,3 +1,5 @@
+<p align="center"><a href="https://argonautlabs.ai/"><img src="docs/branding/argonaut-labs.svg" width="112" alt="Argonaut Labs"></a></p>
+
 # DS4 Argodrive — DeepSeek V4.1 on three SSDs
 
 **Two platforms, two champions, both output-identical to the unmodified engine.** This fork carries two lines of work on DeepSeek V4.1 Flash Q4 (518.6 GB) with experts streamed from SSD: the Apple Silicon / Metal line on this branch, and a CUDA line for a single NVIDIA RTX PRO 6000 on branch [`cuda-host-expert-pool`](https://github.com/argonautlabsai/ds4-argodrive/tree/cuda-host-expert-pool).
