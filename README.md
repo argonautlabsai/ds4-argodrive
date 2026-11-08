@@ -430,3 +430,8 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before sending a pull request.
 The DwarfStar logo was designed by hand by Salvatore Sanfilippo, made more
 graphical with AI, and manually reworked by Ben Gnomino, whose human touch made
 it rock.
+
+
+## Related research: Kimi 3.1 on one GPU
+
+For Kimi K3.1 Pro on Linux and NVIDIA CUDA, see the separate [Argodrive DS4 Kimi K3.1 engine](https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1) and its [single-GPU setup and benchmark guide](https://argonautlabs.ai/research/kimi-k31-single-gpu.html). It was tested on one 96 GB RTX PRO 6000 Blackwell with experts streamed from NVMe. Its hardware, model version and benchmark conditions differ from the results in this repository.
