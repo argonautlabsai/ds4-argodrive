@@ -2,6 +2,13 @@
 
 # DS4 Argodrive — DeepSeek V4.1 on three SSDs
 
+> **Our current work is in [argonautlabsai/argodrive-ds4-kimi-k3.1](https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1).**
+> Since November 2026 the engine work continues there: DeepSeek V4.1 Flash 1017 at 111 tok/s decode on two RTX PRO 6000
+> cards with its own drafter (the same output as without it), and Kimi K3.1 Pro, Qwen 4, Qwen3.8-Flash-Next and Amazon
+> Ergo, on NVIDIA CUDA and Apple Metal. Read more: [DeepSeek V4.1 Flash at 111 tokens per second on two GPUs](https://argonautlabs.ai/research/deepseek-v41-two-gpus.html).
+> This repository keeps the DeepSeek V4.1 work of September and October 2026 and its evidence; the figures below are
+> from that time, on the earlier DeepSeek V4.1 Flash Q4 file.
+
 **Two platforms, two champions, both output-identical to the unmodified engine.** This fork carries two lines of work on DeepSeek V4.1 Flash Q4 (518.6 GB) with experts streamed from SSD: the Apple Silicon / Metal line on this branch, and a CUDA line for a single NVIDIA RTX PRO 6000 on branch [`cuda-host-expert-pool`](https://github.com/argonautlabsai/ds4-argodrive/tree/cuda-host-expert-pool).
 
 | Platform | Prompt processing | Steady decode | Evidence |
